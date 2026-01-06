@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book List</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Book List</h1>
+<a href="/add">Add New Book</a>
+<hr>
+
+{% for book in books %}
+<div class="card">
+    <p><b>Title:</b> {{ book['judul'] }}</p>
+    <p><b>Author:</b> {{ book['penulis'] }}</p>
+    <a href="/edit/{{ book['id'] }}">Edit</a> |
+    <a href="/delete/{{ book['id'] }}">Delete</a>
+</div>
+{% endfor %}
+
+</body>
+</html>

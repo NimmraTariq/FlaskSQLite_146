@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Book</title>
+</head>
+<body>
+<h2>Edit Book</h2>
+
+<form method="post">
+    Title: <input type="text" name="judul" value="{{ book['judul'] }}"><br><br>
+    Author: <input type="text" name="penulis" value="{{ book['penulis'] }}"><br><br>
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>
